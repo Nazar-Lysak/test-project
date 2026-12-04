@@ -60,14 +60,12 @@ button {
     margin: 0 auto;
     margin-left: auto;
     margin-right: auto;
-    
 }
 
 @media screen and (min-width: 768px) {
     .container {
         max-width: 768px;
     }
-         
 }
 
 @media screen and (min-width: 1158px) {
